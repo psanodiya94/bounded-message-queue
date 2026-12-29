@@ -49,4 +49,6 @@ tests under sanitizers.
 - If `T`'s move constructor throws during `pop`, the item stays at the front in
   whatever state that constructor left it.
 
-Developed with AI assistance.
+## Author
+
+Created and maintained by [Pradumn Sanodiya](https://github.com/psanodiya94), with AI assistance.
